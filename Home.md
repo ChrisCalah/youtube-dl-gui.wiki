@@ -9,3 +9,6 @@ Assuming [#107](https://github.com/StefanLobbenmeier/youtube-dl-gui/issues/107) 
 [main.js](https://github.com/ChrisCalah/youtube-dl-gui/blob/master/main.js) instantiates the class FfmpegUpdater and uses function checkUpdate()
 
 CheckUpdate() can be considered the main function of [FfmpegUpdater.js](https://github.com/ChrisCalah/youtube-dl-gui/blob/master/modules/FfmpegUpdater.js) 
+CheckUpdate() first confirms whether or not Ffmpeg is preinstalled
+
+It then obtains the local version and the remote version
