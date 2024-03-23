@@ -12,3 +12,7 @@ CheckUpdate() can be considered the main function of [FfmpegUpdater.js](https://
 CheckUpdate() first confirms whether or not Ffmpeg is preinstalled
 
 It then obtains the local version and the remote version
+
+
+
+log 3/23: It turned into a project to understand someone else's code more than anything!
